@@ -14,3 +14,13 @@
 3. 定时巡检要在 Dot 里单独设置和验证。下载、解压或提供正文都不会自动启用巡检，也不会自动授予任何权限。
 
 这个公开仓库可用来保存和回看公开版的改动历史。不要在这里上传私人任务清单、全局私有规则、账户信息或项目原件。
+
+## English
+
+**Agent Task Follow-through is a skill designed specifically for ChatGPT Dot.** It helps Dot keep multi-step projects moving when one workstream finishes a batch but no one picks up the remaining work.
+
+1. [Download the ZIP](https://github.com/627150795/agent-task-followthrough/archive/refs/heads/main.zip) and extract the `agent-task-followthrough/` folder.
+2. If your Dot offers skill import, use [`SKILL.md`](agent-task-followthrough/SKILL.md) as the entry point. Otherwise, give Dot the text of that file and ask it to follow the workflow for a specific project. The skill text and checklist are in Chinese.
+3. Share your existing project checklist. Try the [handoff test](agent-task-followthrough/references/checklist.md) on a small task first: keep active work running, pick up work that has been left idle, and leave decisions that need your approval to you.
+
+Set up and verify scheduled checks separately in Dot. Downloading or sharing these files does not enable a schedule or grant permissions. This public repository keeps the history of public versions; do not upload private checklists, instructions, account details, or project files.
