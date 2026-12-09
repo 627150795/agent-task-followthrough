@@ -1,15 +1,16 @@
-# Agent Task Follow-through / 长任务不漏跑
+# Dot 长任务不漏跑 / Agent Task Follow-through
 
-给会跨轮、并行或定时执行的 AI 助手使用的 Skill。解决一个常见问题：项目看起来还在推进，但有一条工作线交回第一批后，再也没人接下一批。
+这是给 ChatGPT Dot 用的长任务跟进 Skill。它解决的是：项目看起来还在推进，但某条工作线交回第一批后，再也没人接下一批。
 
-## 开始用
+## 下载
 
-1. 支持 Agent Skills 的客户端，可导入或放入其技能搜索目录中的 `agent-task-followthrough/` 整个文件夹；入口是 `SKILL.md`。具体导入权限由客户端决定，放到 GitHub 不会自动安装。
-2. 不支持导入时，把 `SKILL.md` 正文作为该助手的项目规则，再给它看现有项目清单。先拿一个短任务验收，不用一次重配所有项目。
-3. 需要后台自检时，在支持定时的客户端单独创建并回读。可从每两小时巡检一次开始，项目专项频率另定。无定时能力时只能在对话或任务恢复时检查。
+- [下载 ZIP](https://github.com/627150795/agent-task-followthrough/archive/refs/heads/main.zip)，也可以在 GitHub 点 **Code → Download ZIP**。
+- [查看 SKILL.md](agent-task-followthrough/SKILL.md) · [查看任务模板与验收自测](agent-task-followthrough/references/checklist.md)
 
-提示词示例：
+## 在 Dot 里使用
 
-> 逐条核对这个项目。每一条未验收的工作线都要有实际负责人、证据和下一步。一批结果返回不等于该线完成。若专项漏派，补一次；已在跑的不重复开始。只报真实进展、可采取行动的新阻塞和需我决定的事项。
+1. 解压后保留 `agent-task-followthrough/` 文件夹。若你的 Dot 支持导入 Skill，以 `SKILL.md` 为入口；没有导入入口，就把 `SKILL.md` 正文交给 Dot，要求按它跟进指定项目。
+2. 把现有项目清单交给 Dot，先用验收自测检查：正在跑的不重复启动、漏派的要接上、等确认的不越权。
+3. 定时巡检要在 Dot 里单独设置和验证。下载、解压或提供正文都不会自动启用巡检，也不会自动授予任何权限。
 
-见 [工作线模板与最小回归用例](agent-task-followthrough/references/checklist.md)。这个包没有脚本、账号绑定、自动定时设置或授权扩展。
+这个公开仓库可用来保存和回看公开版的改动历史。不要在这里上传私人任务清单、全局私有规则、账户信息或项目原件。
